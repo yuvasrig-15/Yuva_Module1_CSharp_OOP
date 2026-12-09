@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yuvas\\Downloads\\yuva_HCLAssessment\\yuva_HCLAssessment\\01_CSharp_OOP_Payments\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04BE1521-893F-1213-7778-911C5880E315}|PaymentProcessing.csproj|c:\\users\\yuvas\\downloads\\yuva_hclassessment\\yuva_hclassessment\\01_csharp_oop_payments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BE1521-893F-1213-7778-911C5880E315}|PaymentProcessing.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yuvas\\Downloads\\yuva_HCLAssessment\\yuva_HCLAssessment\\01_CSharp_OOP_Payments\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\yuvas\\Downloads\\yuva_HCLAssessment\\yuva_HCLAssessment\\01_CSharp_OOP_Payments\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwEMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:56:34.056Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
